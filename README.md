@@ -5,6 +5,6 @@ AI was able to inspect the front end and recreate the JS
 
 This is The Shakumatic restored.
 
-Penatonic blues minor scales at any lenght 
+Penatonic blues minor scales at any length 
 
 Use PVC etc. or Bamboo. If you can play any length of tubing then this will effectively calculate the finger hole placement.
